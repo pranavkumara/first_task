@@ -1,0 +1,6 @@
+pydantic
+typing
+contextlib
+sqlite3
+pytest
+fastapi
